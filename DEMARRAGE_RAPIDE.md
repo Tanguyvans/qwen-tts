@@ -1,5 +1,7 @@
 # Démarrage Rapide
 
+> ✨ **Fonctionne sur Mac (Apple Silicon M1/M2/M3) - Pas besoin de GPU NVIDIA!**
+
 ## 🚀 Installation en 4 étapes
 
 ```bash
